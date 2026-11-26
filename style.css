@@ -134,9 +134,8 @@ main {
 
     .project-list {
         display: grid;
-        grid-template-columns: repeat(2, 260px);
-        grid-template-rows: repeat(2, 340px);
-        gap: 24px;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
     }
 }
 
