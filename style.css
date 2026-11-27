@@ -6,7 +6,7 @@ body {
     --iron-grey: #495057;
     --slate-grey: #6c757d;
     --pale-slate: #adb5bd;
-    --light-late: #ced4da;
+    --light-slate: #ced4da;
     --alabaster-grey: #dee2e6;
     --platinum: #e9ecef;
     --bright-snow: #f8f9fa;
@@ -101,17 +101,47 @@ main {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(2, 340px);
-    border-left: 1px solid var(--alabaster-grey);
-    border-top: 1px solid var(--alabaster-grey);
+    border-left: 1px solid var(--pale-slate);
+    border-top: 1px solid var(--pale-slate);
 }
 
-.project {
-    border-right: 1px solid var(--alabaster-grey);
+.project > img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
     border-bottom: 1px solid var(--alabaster-grey);
+    opacity: 0.6;
+
+    transition: opacity .2s ease;
+}
+
+.project:hover > img {
+    opacity: 1;
 }
 
 .project-info {
     padding: 24px;
+    transition: transform .2s ease;
+}
+
+.project:hover .project-info {
+    transform: scale(1.05);
+}
+
+.project-link {
+    border-right: 1px solid var(--pale-slate);
+    border-bottom: 1px solid var(--pale-slate);
+
+    text-decoration: none;
+    color: black;
+}
+
+a svg {
+    transition: transform .3s ease;
+}
+
+a:hover svg {
+    transform: scale(1.1);
 }
 
 @keyframes wiggle {
