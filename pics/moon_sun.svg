@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="4.8511324mm"
+   height="12.489443mm"
+   viewBox="0 0 4.8511324 12.489443"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"><inkscape:page
+       x="7.518793e-15"
+       y="0"
+       width="4.8511329"
+       height="12.489443"
+       id="page2"
+       margin="0"
+       bleed="0" /></sodipodi:namedview><defs
+     id="defs1" /><g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-105.50777,-101.57805)"><path
+       d="m 23.93,23.93 q 1.63,-1.63 1.63,-3.93 0,-2.3 -1.63,-3.93 -1.63,-1.63 -3.93,-1.63 -2.3,0 -3.93,1.63 -1.63,1.63 -1.63,3.93 0,2.3 1.63,3.93 1.63,1.63 3.93,1.63 2.3,0 3.93,-1.63 z M 14.1,25.9 q -2.44,-2.44 -2.44,-5.9 0,-3.46 2.44,-5.9 2.44,-2.44 5.9,-2.43 3.46,0.01 5.9,2.44 2.44,2.43 2.43,5.89 -0.01,3.46 -2.43,5.9 -2.42,2.44 -5.9,2.43 -3.48,-0.01 -5.9,-2.43 z M 8.33,21.39 H 1.67 v -2.78 h 6.66 z m 30,0 h -6.66 v -2.78 h 6.67 v 2.78 z M 18.61,8.33 V 1.67 h 2.78 v 6.66 z m 0,30 v -6.66 h 2.78 v 6.67 H 18.61 Z M 10.83,12.69 6.65,8.65 8.64,6.61 l 4,4.17 -1.81,1.92 z m 20.56,20.67 -4.07,-4.18 1.87,-1.9 4.15,4.07 -1.96,2.01 z m -4.11,-22.55 4.07,-4.15 2.04,1.96 -4.14,4.06 -1.97,-1.86 z m -20.64,20.55 4.15,-4.07 1.93,1.9 -4.07,4.16 z M 20,20 Z"
+       id="path1-3"
+       style="fill:#f8f9fa"
+       transform="matrix(0.13229167,0,0,0.13229167,105.28685,108.99544)" /><path
+       d="M 20,35 Q 13.75,35 9.37,30.62 4.99,26.24 5,20 5.01,13.76 9.38,9.38 13.75,5 20,5 q 0.42,0 0.85,0.03 0.43,0.03 1.01,0.08 -1.57,1.29 -2.46,3.24 -0.89,1.95 -0.9,4.15 0,3.75 2.63,6.38 2.63,2.63 6.37,2.62 2.21,0 4.15,-0.85 1.94,-0.85 3.24,-2.34 0.06,0.51 0.08,0.91 0.02,0.4 0.03,0.78 0,6.25 -4.38,10.63 Q 26.24,35.01 20,35 Z"
+       id="path1"
+       style="fill:#212529"
+       transform="matrix(0.13229167,0,0,0.13229167,105.28751,100.9166)" /></g></svg>

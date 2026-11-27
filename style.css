@@ -14,6 +14,8 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    align-content: center;
+    margin: 0;
 
     font-family: "Atkinson Hyperlegible", sans-serif;
 
@@ -21,15 +23,26 @@ body {
 }
 
 header, footer {
-    position: relative;
     display: flex;
-    padding: 24px;
     justify-content: center;
+    align-self: stretch;
+    background-color: var(--bright-snow);
+    transition: background-color .3s ease;
+}
+
+header > div,
+footer > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+    position: relative;
+    padding: 24px;
     gap: 12px;
     max-width: 870px;
 }
 
-footer {
+footer > div {
     flex-direction: column;
 }
 
@@ -60,6 +73,20 @@ section {
 
 h3, h5 {
     font-family: "Atkinson Hyperlegible Mono", sans-serif;
+    transition: box-shadow .3s ease;
+}
+
+header h3,
+footer h3 {
+    box-shadow: 
+        var(--bright-snow) -4px 0 0,
+        rgb(255, 60, 60) -6px 0 0;
+}
+
+main h3 {
+    box-shadow: 
+        white -4px 0 0,
+        rgb(255, 60, 60) -6px 0 0;
 }
 
 button#light-dark {
@@ -71,28 +98,43 @@ button#light-dark {
     height: 28px;
     border: none;
     border-radius: 20px;
+    overflow: hidden;
 
     transition: box-shadow .3s ease;
 }
 
-button#light-dark::before {
-    content: url('pics/dark-mode.svg');
-    display: inline-block;  /* makes rotate work */
+button#light-dark > img {
     position: relative;
-    top: 1px;
-    left: -1.5px;
+    left: -1.2px;
+    top: 5px;
+    transform-origin: 10px 10px;
+    transition: transform .8s ease .2s;
 }
 
-button#light-dark:hover::before {
+button#light-dark:hover > img {
     animation: wiggle .8s ease;
 }
 
+button#light-dark > img.dark {
+    transform: translateY(-30px);
+    transform-origin: 10px 10px;
+}
+
 button#light-dark:hover {
-    box-shadow: inset var(--iron-grey) 0 0 1px 1px;
+    box-shadow: var(--iron-grey) 0 0 1px 1px;
     cursor: pointer;
 }
 
 main {
+    display: flex;
+    justify-content: center;
+    align-self: stretch;
+    transition: background-color .3s ease;
+}
+
+main > div {
+    display: flex;
+    flex-direction: column;
     padding: 24px;
     max-width: 870px;
 }
@@ -103,6 +145,12 @@ main {
     grid-template-rows: repeat(2, 340px);
     border-left: 1px solid var(--pale-slate);
     border-top: 1px solid var(--pale-slate);
+}
+
+.project {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .project > img {
@@ -120,12 +168,16 @@ main {
 }
 
 .project-info {
+    height: 100%;
     padding: 24px;
+}
+
+.project-info p {
     transition: transform .2s ease;
 }
 
-.project:hover .project-info {
-    transform: scale(1.05);
+.project-link:hover .project-info p {
+    transform: scale(1.03);
 }
 
 .project-link {
@@ -144,6 +196,61 @@ a:hover svg {
     transform: scale(1.1);
 }
 
+/* DARK MODE */
+header.dark {
+    background-color: var(--shadow-grey);
+}
+
+header.dark span, 
+header.dark h3,
+header.dark p {
+    color: var(--bright-snow);
+}
+
+header.dark button#light-dark:hover {
+    box-shadow: var(--platinum) 0 0 1px 1px;
+    cursor: pointer;
+}
+
+header.dark h3,
+footer.dark h3,
+main.dark h3 {
+    box-shadow: 
+        var(--shadow-grey) -4px 0 0,
+        rgb(255, 60, 60) -6px 0 0;
+}
+
+main.dark {
+    background-color: var(--shadow-grey);
+}
+
+main.dark h3,
+main.dark a {
+    color: var(--bright-snow);
+}
+
+main.dark .project-list,
+main.dark .project-link {
+    border-color: var(--bright-snow);
+}
+
+main.dark .project-info {
+    background-color: var(--iron-grey);
+}
+
+footer.dark {
+    background: linear-gradient(var(--shadow-grey), var(--gunmetal));
+}
+
+footer.dark h3,
+footer.dark p {
+    color: var(--bright-snow);
+}
+
+footer.dark svg {
+    fill: var(--bright-snow);
+}
+
 @keyframes wiggle {
     0% { rotate: z 0deg; }
     25% { rotate: z -20deg; }
@@ -153,7 +260,8 @@ a:hover svg {
 }
 
 @media (max-width: 1032px) {
-    header, footer {
+    header > div, 
+    footer > div {
         flex-direction: column;
         align-items: center;
     }
@@ -170,7 +278,8 @@ a:hover svg {
 }
 
 @media (max-width: 600px) {
-    header, footer {
+    header > div, 
+    footer > div {
         flex-direction: column;
         align-items: center;
     }
